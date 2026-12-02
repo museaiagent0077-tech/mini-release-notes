@@ -1,0 +1,1 @@
+v2.0.1 — Fixed: waking up at 3 a.m. to 'just check one thing.' Known issue: the chair is now a wardrobe. Fix scheduled: never.
